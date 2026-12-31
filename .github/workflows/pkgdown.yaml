@@ -254,7 +254,7 @@ jobs:
       - name: Install R package 🚧
         run: |
           if (file.exists("renv.lock")) renv::restore()
-          install.packages("plumber", repos = "https://r-project.org")
+          install.packages("plumber")
           install.packages(".", repos=NULL, type="source")
         shell: Rscript {0}
         working-directory: ${{ github.event.repository.name }}/${{ inputs.package-subdirectory }}
