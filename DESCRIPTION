@@ -1,7 +1,7 @@
 Type: Package
 Package: coursera.cicd.lab
 Title: R Package Template
-Version: 0.1.0.9214
+Version: 0.1.0.9215
 Date: 2026-12-31
 Authors@R:
     person("insightsengineering", , , "insightsengineering@example.com", role = c("aut", "cre"))
@@ -24,9 +24,8 @@ Suggests:
     testthat (>= 3.0)
 VignetteBuilder:
     knitr
+Config/roxygen2/version: 8.1.2
 Encoding: UTF-8
 Language: en-US
 LazyData: true
 Roxygen: list(markdown = TRUE)
-Config/roxygen2/version: 8.1.2
-
